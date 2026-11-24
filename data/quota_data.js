@@ -11697,7 +11697,168 @@ let Destination_Quota = `
   "Quota": 12,
   "Year": "2026",
   "Month": "11"
+ },
+
+
+
+
+ {
+  "Dest": "AGP",
+  "Quota": 10,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "ALC",
+  "Quota": 5,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "AMS",
+  "Quota": 136,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "ARN",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "AYT",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "BGO",
+  "Quota": 3,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "BUD",
+  "Quota": 15,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "CDG",
+  "Quota": 21,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "CPH",
+  "Quota": 35,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "FAE",
+  "Quota": 8,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "FRA",
+  "Quota": 39,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "FUE",
+  "Quota": 6,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "GDN",
+  "Quota": 11,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "HRG",
+  "Quota": 10,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "IAS",
+  "Quota": 10,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "KTW",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "LGW",
+  "Quota": 16,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "LHR",
+  "Quota": 35,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "LPA",
+  "Quota": 25,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "OSL",
+  "Quota": 34,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "OTP",
+  "Quota": 22,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "RIX",
+  "Quota": 7,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "SID",
+  "Quota": 3,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "TFS",
+  "Quota": 11,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "TIA",
+  "Quota": 10,
+  "Year": "2026",
+  "Month": "12"
+ },
+ {
+  "Dest": "WAW",
+  "Quota": 11,
+  "Year": "2026",
+  "Month": "12"
  }
+
 
 ]    
 
